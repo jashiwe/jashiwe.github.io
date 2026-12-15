@@ -1,5 +1,0 @@
-{{- /* 原样输出页面资源里的 artifact.html（独立网页版式的文档页）。
-      此模板不定义 block，不走 baseof，整页就是文档本身。 */ -}}
-{{- with .Resources.GetMatch "artifact.html" -}}
-{{ .Content | safeHTML }}
-{{- end -}}

@@ -1,3 +1,7 @@
+{{- /* 独立网页（专题页）：整页直出页面资源里的 artifact.html，不套站点外壳 */ -}}
+{{- if .Params.raw -}}
+{{- with .Resources.GetMatch "artifact.html" -}}{{ .Content | safeHTML }}{{- end -}}
+{{- else -}}
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -27,3 +31,4 @@
   {{ partial "footer.html" . }}
 </body>
 </html>
+{{- end -}}
